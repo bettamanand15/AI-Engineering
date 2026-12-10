@@ -6,7 +6,7 @@ My AI Engineering journey - Python, Machine Learning, Generative AI, RAG, LangCh
 
 | Project | What It Does | Tech Used |
 | :--- | :--- | :--- |
-| [DocuMind AI](Project/DocuMind-AI) | Chat with multiple PDFs, Mindmap & Flowchart generation | Python, Flask, RAG, FAISS, ChromaDB, Ollama, LangChain |
+| [DocuMind AI](Project/DocuMind-AI) | Chat with multiple PDFs + Images, Mindmap & Flowchart generation | Python, Flask, RAG, FAISS, ChromaDB, Ollama, LangChain |
 
 ## 🛠️ Skills I'm Building
 
