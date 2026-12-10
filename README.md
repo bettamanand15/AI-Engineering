@@ -10,11 +10,11 @@ My AI Engineering journey - Python, Machine Learning, Generative AI, RAG, LangCh
 
 ## 🛠️ Skills I'm Building
 
-* Python, Flask, REST APIs
-* Generative AI, RAG, Prompt Engineering
-* LangChain, Ollama, Sentence Transformers
-* FAISS, ChromaDB, Vector Search
-* PyMuPDF, Tesseract OCR, Graphviz
+- Python, Flask, REST APIs
+- Generative AI, RAG, Prompt Engineering, Ollama
+- LangChain, Sentence Transformers, FAISS, ChromaDB, Vector Search
+- Document AI: PyMuPDF, PDF Text Extraction, Tesseract OCR, Multiple PDF / Image Uploads
+- Visualization: Graphviz, Mind-Map Generation, Flowchart Generation
 
 ## 📁 Structure
 ```text
