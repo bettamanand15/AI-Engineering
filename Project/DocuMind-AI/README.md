@@ -57,11 +57,11 @@ python app.py
 Open in browser: http://127.0.0.1:5000
 Note: Ollama must be installed and running locally for chat to work.
 
-🎯 What I Learned
-Building end-to-end RAG pipeline from scratch
-Hybrid ingestion for text + scanned documents
-Vector search with FAISS & ChromaDB
-Local LLM orchestration with Ollama
-Clean modular backend architecture with Flask
+## 🎯 What I Learned
+- Building end-to-end RAG pipeline from scratch
+- Hybrid ingestion for text + scanned documents
+- Vector search with FAISS & ChromaDB
+- Local LLM orchestration with Ollama
+- Clean modular backend architecture with Flask
 
 Built by Bettam Anand | B.Tech CSE (Data Science)
