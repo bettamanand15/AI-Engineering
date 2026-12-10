@@ -1,0 +1,8 @@
+flask
+langchain
+langchain-community
+pymupdf
+faiss-cpu
+sentence-transformers
+ollama
+chromadb
