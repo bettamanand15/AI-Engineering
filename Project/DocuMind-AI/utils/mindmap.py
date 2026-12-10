@@ -1,0 +1,55 @@
+""" from collections import defaultdict
+import re
+
+def extract_keywords(text):
+    words = re.findall(r'\b[A-Za-z]{4,}\b', text.lower())
+    freq = {}
+
+    for word in words:
+        freq[word] = freq.get(word, 0) + 1
+
+    sorted_words = sorted(freq.items(), key=lambda x: x[1], reverse=True)
+    keywords = [w[0] for w in sorted_words[:12]]
+
+    return keywords
+
+
+def generate_mindmap(text):
+    keywords = extract_keywords(text)
+
+    mindmap = defaultdict(list)
+
+    for word in keywords:
+        category = word[0].upper()
+        mindmap[category].append(word)
+
+    return dict(mindmap) """
+
+from graphviz import Digraph
+import re
+
+def extract_keywords(text):
+    words = re.findall(r'\b[A-Za-z]{4,}\b', text.lower())
+    freq = {}
+
+    for word in words:
+        freq[word] = freq.get(word, 0) + 1
+
+    sorted_words = sorted(freq.items(), key=lambda x: x[1], reverse=True)
+    return [w[0] for w in sorted_words[:10]]
+
+
+def generate_mindmap(text, output_path="static/mindmap"):
+    keywords = extract_keywords(text)
+
+    dot = Digraph(format="png")
+
+    # Center node
+    dot.node("MAIN", "MAIN TOPIC", shape="ellipse", style="filled", color="lightblue")
+
+    for i, word in enumerate(keywords):
+        dot.node(str(i), word, shape="box", style="filled", color="lightgreen")
+        dot.edge("MAIN", str(i))
+
+    file_path = dot.render(output_path, cleanup=True)
+    return file_path
