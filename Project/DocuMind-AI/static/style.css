@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #f0f2f5;
+}
+
+.main {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    width: 40%;
+    background: #ffffff;
+    padding: 15px;
+    border-right: 2px solid #ddd;
+    overflow-y: auto;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+/* CHAT BOX */
+#chatBox {
+    flex: 1;
+    overflow-y: auto;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* CHAT BUBBLES */
+.user {
+    text-align: right;
+    margin: 10px;
+}
+
+.ai {
+    text-align: left;
+    margin: 10px;
+}
+
+.user span {
+    background: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 15px;
+}
+
+.ai span {
+    background: #e4e6eb;
+}
+
+.user span {
+    background: #007bff;
+    color: white;
+}
+
+.user span, .ai span {
+    display: inline-block;
+    max-width: 80%;
+    padding: 10px 14px;
+    border-radius: 15px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+    line-height: 1.5;
+}
+
+/* INPUT */
+.chat-input {
+    display: flex;
+    margin-top: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+}
+
+.chat-input button {
+    padding: 10px;
+    background: black;
+    color: white;
+}
+
+/* PDF PREVIEW */
+#pdfPreview {
+    margin-top: 10px;
+    height: 70vh;
+    overflow-y: scroll;
+    border: 1px solid #ddd;
+}
+
+.pdf-container {
+    margin-bottom: 10px;
+}
+
+.pdf-container button {
+    margin-bottom: 5px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.fullscreen {
+    position: relative;
+    z-index: 10;
+}
+
+.pdf-frame {
+    width: 100%;
+    height: 300px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+#pdfList button {
+    margin: 3px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.highlight-box {
+    margin-top: 10px;
+    padding: 10px;
+    background: #fff8c4;
+    border-left: 5px solid #ffcc00;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+mark {
+    background-color: yellow;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+#pdfViewer canvas {
+    width: 100%;
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+.textLayer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+.textLayer span {
+    position: absolute;
+    white-space: pre;
+    transform-origin: 0% 0%;
+    color: transparent; /* keep invisible */
+}
+
+/* .highlight-text {
+    background: rgba(255, 255, 0, 0.5);
+    color: transparent !important;
+} */
+
+.textLayer {
+    opacity: 0.25;
+}
+
+.highlight-text {
+    background: rgba(255, 255, 0, 0.6);
+    color: black !important;
+    border-radius: 2px;
+}
