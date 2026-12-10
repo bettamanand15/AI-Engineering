@@ -1,39 +1,42 @@
-# DocuMind AI - Multi-PDF Chat & Knowledge Assistant 🧠📄
+# DocuMind AI - Multi-Document Chat & Knowledge Assistant 🧠📄
 
-Chat with your documents. Upload multiple PDFs or scanned images, ask questions, and get answers directly from your documents - with Mindmap & Flowchart.
+Upload multiple PDFs and images together, ask questions about their content, and get answers - with Mindmap & Flowchart.
 
 ## ✨ What It Does
 
-- Upload multiple PDFs and scanned images at once
-- Ask questions and get context-aware answers from your documents
-- Auto-generate Mind Map from document content
-- Auto-generate Flowchart from document content
-- Works with both text PDFs and scanned / image-based PDFs
+- Upload multiple PDF documents and images together - in any combination
+- Ask questions and get answers from all uploaded documents
+- Generate Mind Map from document content
+- Generate Flowchart from document content
+- Works with both text PDFs and scanned / image-based documents
 
 ## 🛠️ Tools & Tech Used
 
 **Language & Backend:**
 Python, Flask, REST APIs
 
-**Generative AI & RAG Stack:**
-LangChain, RAG (Retrieval-Augmented Generation), Prompt Engineering, Ollama (Local LLM)
+**LLM & RAG:**
+LangChain, RAG, Ollama, Context-Based Question Answering
 
-**Embeddings & Vector DB:**
-Sentence Transformers (all-MiniLM-L6-v2), FAISS, ChromaDB, Semantic Search
+**Embeddings & Vector Store:**
+Sentence Transformers, Semantic Search, FAISS, ChromaDB
 
-**Document AI & Visualization:**
-PyMuPDF, Tesseract OCR, Graphviz
+**Document AI:**
+PyMuPDF, PDF Text Extraction, Tesseract OCR, Multiple PDF / Image Uploads
+
+**Visualization:**
+Graphviz, Mind-Map Generation, Flowchart Generation
 
 **Tools:**
 Git, GitHub, VS Code
 
 ## ⚙️ How It Works
 
-1. **Ingestion:** PyMuPDF reads text PDFs, Tesseract OCR reads scanned images
-2. **Chunking & Embedding:** Document split into chunks, converted to embeddings using all-MiniLM-L6-v2
-3. **Vector Search:** Chunks stored in FAISS / ChromaDB, top relevant chunks retrieved
-4. **Answer Generation:** Ollama LLM generates answer strictly from retrieved context
-5. **Visualization:** Graphviz creates Mindmap & Flowchart from document insights
+1. **Upload:** User uploads multiple PDFs and images in any combination
+2. **Text Extraction:** PyMuPDF for PDFs, Tesseract OCR for image-based text
+3. **Retrieval:** Text converted to embeddings, relevant context retrieved from vector store
+4. **Answer:** Ollama local LLM generates answer grounded in retrieved document content
+5. **Visualize:** Graphviz renders Mind Map and Flowchart from extracted information
 
 ## 📁 Project Structure
 
@@ -51,23 +54,19 @@ Project/DocuMind-AI/
 └── requirements.txt
 ```
 
-## 🚀 How to Run
-
+##🚀 How to Run
 ```bash
 pip install -r requirements.txt
 python app.py
 ```
-
 Open in browser: http://127.0.0.1:5000
 
-**Note:**
-Ollama must be installed and running locally for chat to work
+**Note**: Ollama must be installed and running locally for chat to work.
 
-## 🎯 What I Learned
-- Building end-to-end RAG pipeline from scratch
-- Hybrid ingestion for text + scanned documents
-- Vector search with FAISS & ChromaDB
-- Local LLM orchestration with Ollama
-- Clean modular backend architecture with Flask
+##🎯 What I Learned
+-Building retrieval-based question-answering workflow
+-Handling multiple PDFs + Images together in one project
+-Local LLM integration with Ollama
+-Organising app into modular components for PDF reading, chatbot, vector storage, mind-map and flowchart generation
 
 Built by Bettam Anand | B.Tech CSE (Data Science)
