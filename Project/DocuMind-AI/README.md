@@ -59,7 +59,8 @@ python app.py
 ```
 
 Open in browser: http://127.0.0.1:5000
-**Note: Ollama must be installed and running locally for chat to work.**
+**Note:**
+Ollama must be installed and running locally for chat to work
 
 ## 🎯 What I Learned
 - Building end-to-end RAG pipeline from scratch
