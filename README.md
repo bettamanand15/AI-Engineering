@@ -24,4 +24,4 @@ AI-Engineering/
 ```
 
 ---
-**Bettam Anand** | B.Tech CSE (Data Science) | Khammam
+**Bettam Anand** | B.Tech CSE (Data Science)
