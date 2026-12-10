@@ -13,13 +13,13 @@ Upload multiple PDFs and images together, ask questions about their content, and
 ## 📸 Screenshots
 
 ### 1. Upload Multiple PDFs + Images & Chat
-![Upload_Chat](assets/files_upload_qa.png)
+![Upload_Chat](output/files_upload_qa.png)
 
 ### 2. Auto Mind Map
-![Mind Map](assets/mind_map.png)
+![Mind Map](output/mind_map.png)
 
 ### 3. Auto Flowchart
-![Flowchart](assets/flow_chart.png)
+![Flowchart](output/flow_chart.png)
 
 ## 🛠️ Tools & Tech Used
 
