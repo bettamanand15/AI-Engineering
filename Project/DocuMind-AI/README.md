@@ -10,6 +10,17 @@ Upload multiple PDFs and images together, ask questions about their content, and
 - Generate Flowchart from document content
 - Works with both text PDFs and scanned / image-based documents
 
+## 📸 Screenshots
+
+### 1. Upload Multiple PDFs + Images & Chat
+![Upload](uploads/files_upload_qa.png)
+
+### 2. Auto Mind Map
+![Mind Map](uploads/mind_map.png)
+
+### 3. Auto Flowchart
+![Flowchart](uploads/flow_chart.png)
+
 ## 🛠️ Tools & Tech Used
 
 **Language & Backend:**
