@@ -36,6 +36,8 @@ Git, GitHub, VS Code
 5. **Visualization:** Graphviz creates Mindmap & Flowchart from document insights
 
 ## 📁 Project Structure
+
+```text
 Project/DocuMind-AI/
 ├── app.py
 ├── utils/
@@ -46,7 +48,9 @@ Project/DocuMind-AI/
 │   └── flowchart.py
 ├── templates/
 ├── static/
-└── requirements.txtjavascript
+└── requirements.txt
+```
+
 ## 🚀 How to Run
 
 ```bash
@@ -55,7 +59,7 @@ python app.py
 ```
 
 Open in browser: http://127.0.0.1:5000
-Note: Ollama must be installed and running locally for chat to work.
+**Note: Ollama must be installed and running locally for chat to work.**
 
 ## 🎯 What I Learned
 - Building end-to-end RAG pipeline from scratch
