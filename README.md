@@ -17,9 +17,11 @@ My AI Engineering journey - Python, Machine Learning, Generative AI, RAG, LangCh
 * PyMuPDF, Tesseract OCR, Graphviz
 
 ## 📁 Structure
+```text
 AI-Engineering/
 └── Project/
     └── DocuMind-AI
+```
+
 ---
 **Bettam Anand** | B.Tech CSE (Data Science) | Khammam
----
