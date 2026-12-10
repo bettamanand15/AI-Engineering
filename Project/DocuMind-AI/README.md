@@ -51,7 +51,8 @@ Project/DocuMind-AI/
 
 ```bash
 pip install -r requirements.txt
-python app.py```
+python app.py
+```
 
 Open in browser: http://127.0.0.1:5000
 Note: Ollama must be installed and running locally for chat to work.
