@@ -64,9 +64,11 @@ Open in browser: http://127.0.0.1:5000
 **Note**: Ollama must be installed and running locally for chat to work.
 
 ##🎯 What I Learned
+
 -Building retrieval-based question-answering workflow
 -Handling multiple PDFs + Images together in one project
 -Local LLM integration with Ollama
 -Organising app into modular components for PDF reading, chatbot, vector storage, mind-map and flowchart generation
 
+---
 Built by Bettam Anand | B.Tech CSE (Data Science)
