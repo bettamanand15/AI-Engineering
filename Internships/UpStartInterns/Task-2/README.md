@@ -2,7 +2,7 @@
 
 I made a small Python script that takes a customer message and returns clean JSON that my code can trust.
 
-LLMs sometimes give wrong JSON. Like they send `"priority": "high"` instead of a number, or they add ```json on top. My script checks that and fixes it.
+LLMs sometimes give wrong JSON. Like they send `"priority": "high"` instead of a number, or they add json markdown on top. My script checks that and fixes it.
 
 ## What I used
 
