@@ -29,7 +29,9 @@ Question: What is the daily meal allowance for outstation travel?
 
 Answer: Meal allowance during outstation travel is capped at Rs. 800 per day. [Source: expense_rules.txt (Chunk 2)]
 
+
 Retrieved Passages:
+
     1. [expense_rules.txt (Chunk 2)] -> "Meal allowance during outstation travel is capped at Rs. 800 per day."
 
 Question: What is the capital of France?
