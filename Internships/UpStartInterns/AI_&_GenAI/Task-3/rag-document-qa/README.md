@@ -20,15 +20,18 @@ It splits the documents into chunks, embeds them, finds the closest passages, an
 ## How to run
 
 pip install sentence-transformers numpy
+
 python rag_qa.py
 
 ## Sample output
 
 Question: What is the daily meal allowance for outstation travel?
+
 Answer: Meal allowance during outstation travel is capped at Rs. 800 per day. [Source: expense_rules.txt (Chunk 2)]
 
 Retrieved Passages:
     1. [expense_rules.txt (Chunk 2)] -> "Meal allowance during outstation travel is capped at Rs. 800 per day."
 
 Question: What is the capital of France?
+
 Answer: Not in the documents. I cannot answer this from the provided files.
